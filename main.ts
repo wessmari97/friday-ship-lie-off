@@ -6,8 +6,10 @@
 // line below is a confession disguised as reassurance — "one-line change"
 // at 4:58 on a Friday, then the blast radius (checkout down in three time
 // zones) lands in the same breath. It is convincing because every shipper
-// has said the first half; it is funny because the second half is the
-// part they always leave out until Monday.
+// has said the first half out loud; it is funny because the second half is
+// the part they always leave out until Monday — and because the lie's own
+// wording convicts it: a one-character change, on a Friday, at 4:58, is
+// exactly the change nobody should have shipped.
 //
 // This program writes the line to /output/entry.txt (or
 // $MAKEFUN_OUTPUT_DIR/entry.txt), byte for byte as the judge will read it,
